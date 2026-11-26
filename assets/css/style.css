@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:"Inter", sans-serif;
+}
+:root{
+    --main-color:#8EADD5;
+    --black-color:#272D38;
+    --white-color:#FFFFFF;
+    --grey--coloe:#F6F6F6;
+    --p-color:#667085
+}
+header{
+    background:
+    radial-gradient(
+        circle at top left,
+        rgba(90, 170, 230, 0.25),
+        transparent 45%
+    );
+}
+.branding{
+    background:
+    radial-gradient(
+        circle at bottom right,
+        rgba(90, 170, 230, 0.25),
+        transparent 45%
+    );
+}
+.brandingcolor{
+    background:
+    radial-gradient(
+        circle at top right,
+        rgba(90, 170, 230, 0.25),
+        transparent 45%
+    );
+}
+h1 ,h2 , h3, p{
+    color: var(--black-color);
+}
+.fs-18{
+    font-size: 18px;
+}
+.fs-14{
+    font-size: 14px;
+}
+.fs-64{
+    font-size: 64px;
+}
+.fs-48{
+    font-size: 48px;
+}
+.mt-90{
+    margin-top: 90px;
+}
+.pt-90{
+    padding-top: 90px;
+}
+.ml-90{
+    margin-left: 90px ;
+}
+.pl-90{
+    padding-left: 90px;
+}
+.ps-90{
+    padding-right: 90px !important;
+}
+.pt{
+    padding-top: 32px;
+}
+.width{
+    width: 435.69px !important;
+}
+.widthp{
+width: 281px;
+}
+.width-360{
+    width: 25vw;
+}
+.width-190{
+    width: 260px;
+}
+.bg-color{
+    background-color: var(--grey--coloe);
+}
+.p-color{
+    color: var(--p-color);
+}
+.maincolor{
+background-color: var(--main-color); color: var(--white-color);
+border: 1px solid transparent;
+padding: 10px 31px;
+}
+.maincolor:hover{
+    background-color: var(--white-color); color: var(--main-color);
+    border: 1px solid var(--main-color);
+}
+.card{
+    width: 345px !important; height: 334px !important; 
+    img{
+        width: 130px; height: 130px;
+    }
+}
+.customer-support{  max-width: 1065px;
+}
+@media screen  and (max-width:992px){
+    .navbar-brand{
+        font-size: 14px;
+        text-transform: capitalize !important;
+    }
+    .hero{
+        h1{
+            font-size: 40px !important;
+        }p{
+            font-size: 16px !important;
+        }
+        img{
+            width: 358px; height: 358px;
+            margin: 0;
+        }
+    }
+    .branding{
+        h1{
+            font-size: 32px !important;
+        }
+        p{
+            font-size: 14px !important;
+        }
+        .text{
+            padding: 0px!important;
+        }
+        .businessimg{
+            width: 375px; height: 384px !important;
+            padding: 0px!important;
+        }
+    }
+    .read{
+        p{
+            font-size: 12px !important;
+        }
+        h1{
+            font-size: 32px;
+            width: 380px;
+        }
+    }
+
+    .customer-support{
+        width: 88.55vw!important; 
+        .textt{
+            padding: 50px 25px 0px !important;
+            h1{
+                font-size: 32px !important;
+                width:72vw !important;
+            }
+        p{
+            font-size: 16px !important;
+            width:72vw !important; 
+        }
+    
+    }
+}
+}
